@@ -2,72 +2,73 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/netfx/2009/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
-    <!-- Retro-82: palette from the Omarchy theme "retro-82" (https://github.com/basecamp/omarchy, MIT) -->
+    <!-- Light template for tools/gen.py: Catppuccin Latte palette from the Omarchy theme "catppuccin-latte" (https://github.com/basecamp/omarchy, MIT) -->
 
     <!-- Theme configuration resources -->
-    <system:Boolean x:Key="EnableDarkMode">True</system:Boolean>
-    <system:Boolean x:Key="EnableInvertSystemNotifyIcons">False</system:Boolean>
+    <system:Boolean x:Key="EnableDarkMode">False</system:Boolean>
+    <system:Boolean x:Key="EnableInvertSystemNotifyIcons">True</system:Boolean>
 
     <!-- Menu resources -->
-    <SolidColorBrush Color="#F205182E" x:Key="MenuBarBackground" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="MenuBarBorder" />
-    <SolidColorBrush Color="#F5031222" x:Key="MenuBackgroundGradient" />
-    <SolidColorBrush Color="#59FAA968" x:Key="MenuItemHoverGradient" />
-    <SolidColorBrush Color="#80FAA968" x:Key="MenuHeaderPressedGradient" />
-    <SolidColorBrush Color="#1FF6DCAC" x:Key="MenuHeaderHoverBackground" />
-    <SolidColorBrush Color="#FFFAA968" x:Key="MenuTopBorderBrush" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="MenuBorderBrush" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="MenuHeaderForeground" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="MenuItemForeground" />
-    <SolidColorBrush Color="#FF3F8F8A" x:Key="ProgramsMenuCategoryForeground" />
-    <SolidColorBrush Color="#99134E5A" x:Key="ProgramsMenuCategoryHoverBackground" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="MenuSeparator" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="SysTrayExpanderColor" />
-    <SolidColorBrush Color="#FF3F8F8A" x:Key="NoItemsForeground" />
+    <SolidColorBrush Color="#F2EFF1F5" x:Key="MenuBarBackground" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="MenuBarBorder" />
+    <SolidColorBrush Color="#F5E3E4E8" x:Key="MenuBackgroundGradient" />
+    <SolidColorBrush Color="#591E66F5" x:Key="MenuItemHoverGradient" />
+    <SolidColorBrush Color="#801E66F5" x:Key="MenuHeaderPressedGradient" />
+    <SolidColorBrush Color="#1F4C4F69" x:Key="MenuHeaderHoverBackground" />
+    <SolidColorBrush Color="#FF1E66F5" x:Key="MenuTopBorderBrush" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="MenuBorderBrush" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="MenuHeaderForeground" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="MenuItemForeground" />
+    <SolidColorBrush Color="#FF9CA0B0" x:Key="ProgramsMenuCategoryForeground" />
+    <SolidColorBrush Color="#99CCD0DA" x:Key="ProgramsMenuCategoryHoverBackground" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="MenuSeparator" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="SysTrayExpanderColor" />
+    <SolidColorBrush Color="#FF9CA0B0" x:Key="NoItemsForeground" />
     <RadialGradientBrush x:Key="NotifyBalloonBackground" Center="0.5,1" GradientOrigin="0.5,1">
-        <GradientStop Color="#91FAA968" Offset="0.0" />
-        <GradientStop Color="#00FAA968" Offset="1.0" />
+        <GradientStop Color="#91D84E2B" Offset="0.0" />
+        <GradientStop Color="#00D84E2B" Offset="1.0" />
     </RadialGradientBrush>
     <Thickness x:Key="MenuBarBorderThickness" Bottom="1" />
+    <DropShadowEffect Color="White" x:Key="MenuHeaderShadow" ShadowDepth="1" Direction="270" Opacity="0.3" BlurRadius="0" />
 
     <!-- Search resources -->
-    <SolidColorBrush Color="#FF031222" x:Key="SearchTitleBackground" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="SearchTitleText" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="SearchResultText" />
-    <SolidColorBrush Color="#FF3F8F8A" x:Key="SearchResultSubtext" />
-    <SolidColorBrush Color="#FF05182E" x:Key="SearchResultBackground0" />
-    <SolidColorBrush Color="#FF0A2540" x:Key="SearchResultBackground1" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="SearchResultHover" />
+    <SolidColorBrush Color="#FFE3E4E8" x:Key="SearchTitleBackground" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="SearchTitleText" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="SearchResultText" />
+    <SolidColorBrush Color="#FF9CA0B0" x:Key="SearchResultSubtext" />
+    <SolidColorBrush Color="#FFEFF1F5" x:Key="SearchResultBackground0" />
+    <SolidColorBrush Color="#FFDCE0E8" x:Key="SearchResultBackground1" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="SearchResultHover" />
 
     <!-- Folder view resources -->
-    <SolidColorBrush Color="#33FAA968" x:Key="DesktopHoverBackground" />
-    <SolidColorBrush Color="#66FAA968" x:Key="DesktopHoverTopBorder" />
-    <SolidColorBrush Color="#33FAA968" x:Key="DesktopHoverBottomBorder" />
-    <SolidColorBrush Color="#55FAA968" x:Key="DesktopPressedBackground" />
-    <SolidColorBrush Color="#88FAA968" x:Key="DesktopPressedTopBorder" />
-    <SolidColorBrush Color="#55FAA968" x:Key="DesktopPressedBottomBorder" />
+    <SolidColorBrush Color="#331E66F5" x:Key="DesktopHoverBackground" />
+    <SolidColorBrush Color="#661E66F5" x:Key="DesktopHoverTopBorder" />
+    <SolidColorBrush Color="#331E66F5" x:Key="DesktopHoverBottomBorder" />
+    <SolidColorBrush Color="#551E66F5" x:Key="DesktopPressedBackground" />
+    <SolidColorBrush Color="#881E66F5" x:Key="DesktopPressedTopBorder" />
+    <SolidColorBrush Color="#551E66F5" x:Key="DesktopPressedBottomBorder" />
 
     <!-- Desktop toolbar resources -->
-    <SolidColorBrush Color="#FF134E5A" x:Key="DesktopNavToolbarBorder" />
-    <SolidColorBrush Color="#E605182E" x:Key="DesktopNavToolbarBackground" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="DesktopNavToolbarBorder" />
+    <SolidColorBrush Color="#E6EFF1F5" x:Key="DesktopNavToolbarBackground" />
 
     <!-- Taskbar resources -->
-    <SolidColorBrush Color="#F205182E" x:Key="TaskbarBottomBackground" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="TaskbarBottomBorder" />
-    <SolidColorBrush Color="#F205182E" x:Key="TaskbarTopBackground" />
-    <SolidColorBrush Color="#FF134E5A" x:Key="TaskbarTopBorder" />
-    <SolidColorBrush Color="#77031222" x:Key="TaskGroupBorder" />
-    <SolidColorBrush Color="#FFF6DCAC" x:Key="TaskbarItemForeground" />
-    <Color x:Key="TaskbarItemInactiveBackground0">#14F6DCAC</Color>
-    <Color x:Key="TaskbarItemInactiveBackground1">#14F6DCAC</Color>
-    <Color x:Key="TaskbarItemInactiveBackground2">#14F6DCAC</Color>
-    <Color x:Key="TaskbarItemInactiveBorder0">#30F6DCAC</Color>
-    <Color x:Key="TaskbarItemInactiveBorder1">#30F6DCAC</Color>
-    <Color x:Key="TaskbarItemFlashingBackground0">#60FAA968</Color>
-    <Color x:Key="TaskbarItemFlashingBackground1">#80FAA968</Color>
-    <Color x:Key="TaskbarItemFlashingBackground2">#A0FAA968</Color>
-    <Color x:Key="TaskbarItemFlashingBorder0">#AFFAA968</Color>
-    <Color x:Key="TaskbarItemFlashingBorder1">#FFFAA968</Color>
+    <SolidColorBrush Color="#F2EFF1F5" x:Key="TaskbarBottomBackground" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="TaskbarBottomBorder" />
+    <SolidColorBrush Color="#F2EFF1F5" x:Key="TaskbarTopBackground" />
+    <SolidColorBrush Color="#FFCCD0DA" x:Key="TaskbarTopBorder" />
+    <SolidColorBrush Color="#77E3E4E8" x:Key="TaskGroupBorder" />
+    <SolidColorBrush Color="#FF4C4F69" x:Key="TaskbarItemForeground" />
+    <Color x:Key="TaskbarItemInactiveBackground0">#144C4F69</Color>
+    <Color x:Key="TaskbarItemInactiveBackground1">#144C4F69</Color>
+    <Color x:Key="TaskbarItemInactiveBackground2">#144C4F69</Color>
+    <Color x:Key="TaskbarItemInactiveBorder0">#304C4F69</Color>
+    <Color x:Key="TaskbarItemInactiveBorder1">#304C4F69</Color>
+    <Color x:Key="TaskbarItemFlashingBackground0">#60D84E2B</Color>
+    <Color x:Key="TaskbarItemFlashingBackground1">#80D84E2B</Color>
+    <Color x:Key="TaskbarItemFlashingBackground2">#A0D84E2B</Color>
+    <Color x:Key="TaskbarItemFlashingBorder0">#AFD84E2B</Color>
+    <Color x:Key="TaskbarItemFlashingBorder1">#FFD84E2B</Color>
     <LinearGradientBrush x:Key="TaskbarItemInactiveBackgroundGradient" StartPoint="0,0" EndPoint="0,1">
         <GradientStop Color="{StaticResource TaskbarItemInactiveBackground0}" Offset="0.0" />
         <GradientStop Color="{StaticResource TaskbarItemInactiveBackground1}" Offset="0.35" />
@@ -86,21 +87,21 @@
         <GradientStop Color="{StaticResource TaskbarItemFlashingBorder0}" Offset="0.0" />
         <GradientStop Color="{StaticResource TaskbarItemFlashingBorder1}" Offset="1.0" />
     </LinearGradientBrush>
-    <SolidColorBrush Color="#40FAA968" x:Key="TaskbarItemInactiveHoverBackground" />
-    <SolidColorBrush Color="#AAFAA968" x:Key="TaskbarItemInactiveHoverBorder" />
-    <SolidColorBrush Color="#66FAA968" x:Key="TaskbarItemInactivePressedBackground" />
-    <SolidColorBrush Color="#4DFAA968" x:Key="TaskbarItemActiveBackground" />
-    <SolidColorBrush Color="#FFFAA968" x:Key="TaskbarItemActiveBorder" />
-    <SolidColorBrush Color="#66FAA968" x:Key="TaskbarItemActiveHoverBackground" />
-    <SolidColorBrush Color="#80FAA968" x:Key="TaskbarItemActivePressedBackground" />
-    <SolidColorBrush Color="#CFFAA968" x:Key="TaskbarItemFlashingDisabledBackground" />
-    <SolidColorBrush Color="#B0FAA968" x:Key="TaskbarItemFlashingHoverBackground" />
-    <SolidColorBrush Color="#CFFAA968" x:Key="TaskbarItemFlashingPressedBackground" />
-    <SolidColorBrush Color="#99028391" x:Key="TaskbarProgressBarFill" />
-    <SolidColorBrush Color="#22F6DCAC" x:Key="TaskThumbHoverBackground" />
-    <SolidColorBrush Color="#AAF6DCAC" x:Key="TaskThumbCloseButtonForeground" />
-    <SolidColorBrush Color="#22F6DCAC" x:Key="TaskThumbCloseButtonHoverBackground" />
-    <SolidColorBrush Color="#AAF85525" x:Key="TaskThumbCloseButtonPressedBackground" />
+    <SolidColorBrush Color="#401E66F5" x:Key="TaskbarItemInactiveHoverBackground" />
+    <SolidColorBrush Color="#AA1E66F5" x:Key="TaskbarItemInactiveHoverBorder" />
+    <SolidColorBrush Color="#661E66F5" x:Key="TaskbarItemInactivePressedBackground" />
+    <SolidColorBrush Color="#4D1E66F5" x:Key="TaskbarItemActiveBackground" />
+    <SolidColorBrush Color="#FF1E66F5" x:Key="TaskbarItemActiveBorder" />
+    <SolidColorBrush Color="#661E66F5" x:Key="TaskbarItemActiveHoverBackground" />
+    <SolidColorBrush Color="#801E66F5" x:Key="TaskbarItemActivePressedBackground" />
+    <SolidColorBrush Color="#CFD84E2B" x:Key="TaskbarItemFlashingDisabledBackground" />
+    <SolidColorBrush Color="#B0D84E2B" x:Key="TaskbarItemFlashingHoverBackground" />
+    <SolidColorBrush Color="#CFD84E2B" x:Key="TaskbarItemFlashingPressedBackground" />
+    <SolidColorBrush Color="#9940A02B" x:Key="TaskbarProgressBarFill" />
+    <SolidColorBrush Color="#224C4F69" x:Key="TaskThumbHoverBackground" />
+    <SolidColorBrush Color="#AA4C4F69" x:Key="TaskThumbCloseButtonForeground" />
+    <SolidColorBrush Color="#224C4F69" x:Key="TaskThumbCloseButtonHoverBackground" />
+    <SolidColorBrush Color="#AAD20F39" x:Key="TaskThumbCloseButtonPressedBackground" />
     <Storyboard x:Key="TaskbarFlashOn">
         <ColorAnimationUsingKeyFrames BeginTime="00:00:00"
                                       Storyboard.TargetName="Border"
@@ -185,4 +186,13 @@
             <SplineColorKeyFrame KeyTime="00:00:00.5000000" Value="{StaticResource TaskbarItemInactiveBorder1}" />
         </ColorAnimationUsingKeyFrames>
     </Storyboard>
+
+    <!-- Image resources -->
+    <BitmapImage x:Key="MenuIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/cairoMenuBlack.png"></BitmapImage>
+    <BitmapImage x:Key="SearchIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/searchBlack.png"></BitmapImage>
+    <BitmapImage x:Key="ActionCenterIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/actionCenterBlack.png"></BitmapImage>
+    <BitmapImage x:Key="VolumeIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/volumeIconBlack.png"></BitmapImage>
+    <BitmapImage x:Key="VolumeLowIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/volumeLowIconBlack.png"></BitmapImage>
+    <BitmapImage x:Key="VolumeOffIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/volumeOffIconBlack.png"></BitmapImage>
+    <BitmapImage x:Key="VolumeMuteIcon" UriSource="pack://application:,,,/CairoDesktop;component/Resources/volumeMuteIconBlack.png"></BitmapImage>
 </ResourceDictionary>
