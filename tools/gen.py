@@ -1,6 +1,6 @@
 import re, os, sys
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-SRC=os.path.join(ROOT,'themes','omarchy','')
+SRC=os.path.join(ROOT,'tools','templates','')
 OUT=os.path.join(ROOT,'themes','editor','')
 os.makedirs(OUT, exist_ok=True)
 ROLES=['bg','bgd','s1','brd','fg','mut','acc','sec','red','grn']
@@ -12,8 +12,7 @@ def tpl(fn, m):
     assert found==set(m.values()), (fn, found-set(m.values()))
     for r,h in m.items(): t=re.sub(r'(#[0-9A-F]{2})'+h, lambda mm: mm.group(1)+'{'+r+'}', t)
     return t.split('\n',5)
-TD=tpl('Omarchy Nord.xaml',DARK); TL=tpl('Omarchy Catppuccin Latte.xaml',LIGHT)
-T=[l.split()for l in open(sys.argv[1]) if l.strip() and not l.startswith('#')]
+TD=tpl('dark.xaml',DARK); TL=tpl('light.xaml',LIGHT)
 for row in open(sys.argv[1]):
     if not row.strip() or row.startswith('#'): continue
     name, kind, cols, src = [x.strip() for x in row.split('|')]
@@ -21,6 +20,6 @@ for row in open(sys.argv[1]):
     for v in c.values(): assert re.fullmatch('[0-9A-F]{6}',v),(name,v)
     lines = TD if kind=='dark' else TL
     body='\n'.join(lines[:4])+'\n    <!-- %s: palette from %s -->\n'%(name,src)+lines[5]
-    body=body.format(**c) if False else re.sub(r'\{(\w+)\}',lambda m:c[m.group(1)],body)
+    body=re.sub(r'\{(\w+)\}',lambda m:c[m.group(1)],body)
     open(OUT+name+'.xaml','w',encoding='utf-8-sig').write(body)
     print('wrote',name)

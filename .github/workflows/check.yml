@@ -1,0 +1,17 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  generated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Themes match palettes.txt
+        run: |
+          python tools/gen.py tools/palettes.txt
+          git status --porcelain -- themes/
+          test -z "$(git status --porcelain -- themes/)"
